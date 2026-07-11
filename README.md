@@ -1,0 +1,1 @@
+# simple-scroll-to-top-wp-plugin
